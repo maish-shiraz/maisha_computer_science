@@ -1,0 +1,14 @@
+• Rickroll. curl ascii.live/rick
+• Nyan Cat. curl ascii.live/nyan
+• Spinning 3D Donut. curl ascii.live/donut
+• Running Forrest Gump. curl ascii.live/forrest
+• Swinging Spider-Man. curl ascii.live/spidyswing
+• Running Batman. curl ascii.live/batman-running
+• Bouncing DVD Logo. curl ascii.live/dvd
+• Spinning Coin. curl ascii.live/coin
+• Live Digital Clock. curl ascii.live/clock
+• Torus Knot. curl ascii.live/torus-knot
+
+
+
+
